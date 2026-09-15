@@ -89,3 +89,52 @@ REMEDIATION
      ↓
 IMPROVEMENT
      ↺
+
+# Solution Overview
+
+Global Compliance Navigator brings regulatory context and Enterprise Architecture intelligence together into one connected decision-support experience.
+
+The solution is designed around a simple architecture chain:
+
+**Jurisdiction → Regulatory Scope → Applicability → Application Portfolio → Risk → Governance → Action**
+
+Instead of viewing compliance as an isolated reporting domain, the report connects compliance signals with the architecture landscape.
+
+---
+
+## The Solution at a Glance
+
+```text
+                    GLOBAL COMPLIANCE NAVIGATOR
+
+                         ┌─────────────────┐
+                         │   JURISDICTION  │
+                         └────────┬────────┘
+                                  │
+                                  ▼
+                         ┌─────────────────┐
+                         │   REGULATORY    │
+                         │      SCOPE      │
+                         └────────┬────────┘
+                                  │
+                                  ▼
+                         ┌─────────────────┐
+                         │  APPLICABILITY  │
+                         └────────┬────────┘
+                                  │
+                                  ▼
+                         ┌─────────────────┐
+                         │   APPLICATION   │
+                         │    PORTFOLIO    │
+                         └────────┬────────┘
+                                  │
+                                  ▼
+                         ┌─────────────────┐
+                         │  PORTFOLIO RISK │
+                         └────────┬────────┘
+                                  │
+                                  ▼
+                         ┌─────────────────┐
+                         │   GOVERNANCE    │
+                         │    & ACTION     │
+                         └─────────────────┘
